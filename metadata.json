@@ -1,0 +1,9 @@
+{
+  "name": "ZoonAi - The AI Beauty Platform of Srinagar",
+  "description": "An AI-first beauty marketplace for Srinagar, offering AI-powered bridal styling, AR try-on, and verified salon discovery. Designed for brides, professionals, and local beauty entrepreneurs.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
